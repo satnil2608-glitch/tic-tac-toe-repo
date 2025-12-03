@@ -1,0 +1,114 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body{
+   font-family: Arial, sans-serif;
+   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+   min-height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.container{
+   background: white;
+   padding: 40px;
+   border-radius: 10px;
+   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+   text-align: center;
+}
+
+.turn-display{
+   font-size: 18px;
+   color: #555;
+   margin-bottom: 20px;
+   font-weight: bold;
+}
+#current-player {
+    color: #667eea;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* The game board - 3x3 grid */
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-gap: 5px;
+    margin-bottom: 30px;
+    justify-content: center;
+    background-color: #ddd;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* Each box in the game board */
+.box {
+    width: 100px;
+    height: 100px;
+    font-size: 32px;
+    font-weight: bold;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.box:hover {
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+}
+
+.box:disabled {
+    cursor: not-allowed;
+}
+
+/* Result message (winner or tie) */
+.result-message {
+    font-size: 24px;
+    color: #27ae60;
+    font-weight: bold;
+    padding: 20px;
+    background-color: #d5f4e6;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.result-message-hidden {
+    display: block;
+}
+
+/* Control buttons */
+.controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 12px 30px;
+    font-size: 16px;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #764ba2;
+    transform: translateY(-2px);
+}
+
+.btn.hidden {
+    display: block;
+}
+
+
+

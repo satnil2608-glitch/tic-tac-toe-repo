@@ -1,0 +1,41 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+    <!--Will be displayed on the top of the game-->
+    <div class = "container">
+        <h1>Tic Tac Toe</h1>
+        <div class = "turn-display">
+            Player <span id="current-player">X</span>'s Turn
+        </div>
+        <!--For the boxes-->
+        <div class = "game-board">
+            <button class="box" id="box-0"></button>
+            <button class="box" id="box-1"></button>
+            <button class="box" id="box-2"></button>
+
+            <button class="box" id="box-3"></button>
+            <button class="box" id="box-4"></button>
+            <button class="box" id="box-5"></button>
+
+            <button class="box" id="box-6"></button>
+            <button class="box" id="box-7"></button>
+            <button class="box" id="box-8"></button>
+        </div>
+        <!--Display winner or tie message-->
+        <div id="result-message" class="result-message-hidden"></div>
+
+        <!--Buttons to control-->
+        <div class="controls">
+            <button id="reset-game" class="btn">Reset Game</button>
+            <button id="new-game"  class="btn">New Game</button>
+        </div>
+    </div>
+    <script src="tictactoe.js"></script>
+ </body>
+ </html>
